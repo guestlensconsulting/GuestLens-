@@ -102,10 +102,10 @@ input::placeholder,textarea::placeholder{color:#8b8376}
 <section id="pilot" style="background:#ece6da;color:#0f0e0c">
   <div style="max-width:1320px;margin:0 auto;padding:clamp(64px,8vw,112px) var(--gx);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:48px 72px;align-items:center">
     <div>
-      <div data-reveal="0" style="font-family:'Geist Mono',monospace;font-variant-numeric:tabular-nums;font-size:12px;letter-spacing:0.18em;text-transform:uppercase;color:#7d6b45;margin-bottom:28px">Pilot visits</div>
-      <h2 data-reveal="100" style="font-family:'Instrument Serif',serif;font-weight:400;font-size:clamp(40px,5vw,76px);line-height:0.98;letter-spacing:-0.02em;margin:0 0 28px;text-wrap:balance">We are choosing three venues for <em style="color:#8a7550">a first visit.</em></h2>
+      <div data-reveal="0" style="font-family:'Geist Mono',monospace;font-variant-numeric:tabular-nums;font-size:12px;letter-spacing:0.18em;text-transform:uppercase;color:#675630;margin-bottom:28px">Pilot visits</div>
+      <h2 data-reveal="100" style="font-family:'Instrument Serif',serif;font-weight:400;font-size:clamp(40px,5vw,76px);line-height:0.98;letter-spacing:-0.02em;margin:0 0 28px;text-wrap:balance">We are choosing three venues for <em style="color:#7d6840">a first visit.</em></h2>
       <p data-reveal="200" style="font-size:18px;line-height:1.7;color:#4e483f;margin:0 0 32px;max-width:28em">There is no fee for the visit or the report. You see exactly how we work before you decide on anything else.</p>
-      <a href="#contact" sc-camel-on-click="{{ askPilot }}" style="display:inline-block;font-size:15px;padding:16px 28px;border-radius:999px;background:#0f0e0c;color:#ece6da;transition:background .4s" style-hover="background:#7d6b45;color:#ece6da">Ask for a pilot visit</a>
+      <a href="#contact" sc-camel-on-click="{{ askPilot }}" style="display:inline-block;font-size:15px;padding:16px 28px;border-radius:999px;background:#0f0e0c;color:#ece6da;transition:background .4s" style-hover="background:#675630;color:#ece6da">Ask for a pilot visit</a>
     </div>
     <div style="border-top:1px solid #cfc6b6">
       <sc-for list="{{ pilot }}" as="p" hint-placeholder-count="3">
@@ -130,7 +130,7 @@ input::placeholder,textarea::placeholder{color:#8b8376}
         <div style="padding:18px 24px;border-bottom:1px solid #d6cdbd;display:flex;justify-content:space-between;gap:12px;font-family:'Geist Mono',monospace;font-variant-numeric:tabular-nums;font-size:12px;letter-spacing:0.08em;white-space:nowrap;flex-wrap:wrap;text-transform:uppercase;color:#6e6658"><span>Sample report · illustrative</span><span>Detailed audit</span></div>
         <div style="padding:24px;display:grid;grid-template-columns:{{ reportCols }};gap:28px;align-items:center;border-bottom:1px solid #d6cdbd">
           <div>
-            <div style="font-family:'Instrument Serif',serif;font-size:76px;line-height:0.9"><span data-count="78">78</span><span style="font-size:22px;color:#8a8272">%</span></div>
+            <div style="font-family:'Instrument Serif',serif;font-size:76px;line-height:0.9"><span data-count="78">78</span><span style="font-size:22px;color:#6e6658">%</span></div>
             <div style="font-size:13px;color:#6e6658;margin-top:6px">Overall score</div>
           </div>
           <div style="display:flex;flex-direction:column;gap:9px">
@@ -144,8 +144,8 @@ input::placeholder,textarea::placeholder{color:#8b8376}
           </div>
         </div>
         <div style="padding:22px 24px;display:flex;flex-direction:column;gap:14px">
-          <div style="display:flex;gap:14px;align-items:baseline"><span style="font-family:'Geist Mono',monospace;font-variant-numeric:tabular-nums;font-size:12px;color:#8a6a3c;flex:none">19:42</span><span style="font-size:15px;line-height:1.55">Waited 4 minutes 10 seconds at the door before being greeted. Two staff members walked past.</span></div>
-          <div style="display:flex;gap:14px;align-items:baseline"><span style="font-family:'Geist Mono',monospace;font-variant-numeric:tabular-nums;font-size:12px;color:#8a6a3c;flex:none">20:31</span><span style="font-size:15px;line-height:1.55">No one checked back after the mains were served. Dessert and coffee were not offered.</span></div>
+          <div style="display:flex;gap:14px;align-items:baseline"><span style="font-family:'Geist Mono',monospace;font-variant-numeric:tabular-nums;font-size:12px;color:#75572c;flex:none">19:42</span><span style="font-size:15px;line-height:1.55">Waited 4 minutes 10 seconds at the door before being greeted. Two staff members walked past.</span></div>
+          <div style="display:flex;gap:14px;align-items:baseline"><span style="font-family:'Geist Mono',monospace;font-variant-numeric:tabular-nums;font-size:12px;color:#75572c;flex:none">20:31</span><span style="font-size:15px;line-height:1.55">No one checked back after the mains were served. Dessert and coffee were not offered.</span></div>
           <div style="margin-top:6px;padding:14px 16px;background:#0f0e0c;color:#ece6da;border-radius:4px;display:flex;gap:14px;align-items:baseline;font-size:15px"><span style="font-family:'Geist Mono',monospace;font-variant-numeric:tabular-nums;font-size:12px;letter-spacing:0.14em;text-transform:uppercase;color:#c9b48a;flex:none">Priority 1</span>Make one person responsible for greeting guests at the door during the 7 to 9pm peak.</div>
         </div>
       </div>
@@ -299,19 +299,19 @@ input::placeholder,textarea::placeholder{color:#8b8376}
 
 <section id="why" style="background:#ece6da;color:#0f0e0c">
   <div style="max-width:1320px;margin:0 auto;padding:clamp(64px,8vw,120px) var(--gx)">
-    <div data-reveal="0" style="font-family:'Geist Mono',monospace;font-variant-numeric:tabular-nums;font-size:12px;letter-spacing:0.18em;text-transform:uppercase;color:#7d6b45;margin-bottom:32px">Why GuestLens</div>
-    <h2 data-reveal="100" style="font-family:'Instrument Serif',serif;font-weight:400;font-size:clamp(40px,5vw,76px);line-height:0.98;letter-spacing:-0.02em;margin:0 0 48px;max-width:14ch;text-wrap:balance">Audit-grade rigour, at the scale of <em style="color:#8a7550">your business.</em></h2>
+    <div data-reveal="0" style="font-family:'Geist Mono',monospace;font-variant-numeric:tabular-nums;font-size:12px;letter-spacing:0.18em;text-transform:uppercase;color:#675630;margin-bottom:32px">Why GuestLens</div>
+    <h2 data-reveal="100" style="font-family:'Instrument Serif',serif;font-weight:400;font-size:clamp(40px,5vw,76px);line-height:0.98;letter-spacing:-0.02em;margin:0 0 48px;max-width:14ch;text-wrap:balance">Audit-grade rigour, at the scale of <em style="color:#7d6840">your business.</em></h2>
     <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));border-top:1px solid #cfc6b6">
       <sc-for list="{{ why }}" as="w" hint-placeholder-count="3">
         <div data-reveal="{{ w.d }}" style="padding:36px var(--gx) 36px 0">
-          <div style="font-family:'Geist Mono',monospace;font-variant-numeric:tabular-nums;font-size:12px;color:#7d6b45;margin-bottom:28px">{{ w.n }}</div>
+          <div style="font-family:'Geist Mono',monospace;font-variant-numeric:tabular-nums;font-size:12px;color:#675630;margin-bottom:28px">{{ w.n }}</div>
           <div style="font-family:'Instrument Serif',serif;font-size:32px;line-height:1.05;margin-bottom:14px">{{ w.t }}</div>
           <div style="font-size:17px;font-weight:300;line-height:1.65;color:#4e483f;max-width:22em">{{ w.b }}</div>
         </div>
       </sc-for>
     </div>
     <div data-reveal="100" style="border-top:1px solid #cfc6b6;margin-top:20px;padding-top:32px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:20px 48px">
-      <p style="margin:0;font-family:'Instrument Serif',serif;font-size:clamp(28px,2.6vw,38px);line-height:1.12">Small issues rarely stay small. We help you catch them <em style="color:#8a7550">at the first step.</em></p>
+      <p style="margin:0;font-family:'Instrument Serif',serif;font-size:clamp(28px,2.6vw,38px);line-height:1.12">Small issues rarely stay small. We help you catch them <em style="color:#7d6840">at the first step.</em></p>
       <div><p style="margin:0 0 16px;font-size:17px;line-height:1.65;color:#4e483f;max-width:34em">GuestLens was founded by a risk and audit professional with more than ten years of experience in controls testing and assurance. We bring the same rigour to hospitality.</p>
       <span style="font-size:17px">Yash Pratap Singh Rathore</span><br><span style="font-size:14px;color:#6e6658">Founder, Dublin</span></div>
     </div>
@@ -440,7 +440,7 @@ class Component extends DCLogic {
         this.ticking = false;
         const y = window.scrollY, H = vh(), nav = this.navRef.current, pr = this.progRef.current;
         if (pr) pr.style.transform = `scaleX(${Math.min(1, y / Math.max(1, document.documentElement.scrollHeight - H)).toFixed(4)})`;
-        if (nav) { const s = y > 40; nav.style.background = s ? 'rgba(15,14,12,0.74)' : 'transparent'; nav.style.backdropFilter = s ? 'blur(18px) saturate(1.2)' : 'none'; nav.style.borderBottomColor = s ? '#24211d' : 'transparent'; }
+        if (nav) { const s = y > 40; nav.style.background = s ? 'rgba(15,14,12,0.95)' : 'transparent'; nav.style.backdropFilter = s ? 'blur(18px) saturate(1.2)' : 'none'; nav.style.borderBottomColor = s ? '#24211d' : 'transparent'; }
         if (this.words && m) {
           const r = m.getBoundingClientRect(), p = Math.min(1, Math.max(0, (H * 0.8 - r.top) / (r.height + H * 0.25))), n = this.words.length;
           this.words.forEach((w, i) => { const on = i / n < p; w.style.opacity = on ? '1' : '0.16'; w.style.color = on && i / n > p - 0.08 ? '#c9b48a' : ''; });
